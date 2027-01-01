@@ -53,6 +53,40 @@ a {
   align-items: center;
   justify-content: space-between;
   padding: 0.9rem 0;
+  gap: 1rem;
+}
+
+.menuBtn {
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  gap: 5px;
+  width: 42px;
+  height: 42px;
+  background: var(--bg-3);
+  border: 1px solid var(--borda);
+  border-radius: 6px;
+  cursor: pointer;
+  padding: 0 10px;
+}
+
+.linha {
+  display: block;
+  height: 2px;
+  width: 100%;
+  background: var(--texto);
+  border-radius: 2px;
+  transition: transform 0.2s, opacity 0.2s;
+}
+
+.linha.fecha:nth-child(1) {
+  transform: translateY(7px) rotate(45deg);
+}
+.linha.fecha:nth-child(2) {
+  opacity: 0;
+}
+.linha.fecha:nth-child(3) {
+  transform: translateY(-7px) rotate(-45deg);
 }
 
 .logo {
@@ -103,11 +137,41 @@ a {
 }
 
 @media (max-width: 720px) {
-  .nav {
-    gap: 0.9rem;
+  .menuBtn {
+    display: flex;
   }
+
+  .nav {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    background: rgba(11, 11, 13, 0.98);
+    border-bottom: 1px solid var(--borda);
+    padding: 0.5rem 0;
+    display: none;
+  }
+
+  .nav.aberto {
+    display: flex;
+  }
+
   .navLink {
-    font-size: 0.75rem;
+    padding: 0.9rem 1.2rem;
+    font-size: 0.95rem;
+    border-bottom: 1px solid var(--borda);
+  }
+
+  .navLink:last-of-type {
+    border-bottom: none;
+  }
+
+  .navCta {
+    margin: 0.6rem 1.2rem 0.4rem;
+    text-align: center;
   }
 }
 
@@ -238,7 +302,7 @@ a {
 /* Cards de unidade */
 .gridUnidades {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
   gap: 1.5rem;
 }
 
@@ -646,11 +710,50 @@ a {
 
 @media (max-width: 640px) {
   .hero {
-    padding: 4.5rem 0 3.5rem;
+    padding: 3.5rem 0 2.8rem;
   }
+
+  .heroTitulo {
+    font-size: clamp(2.4rem, 12vw, 3.5rem);
+  }
+
+  .heroSub {
+    font-size: 0.98rem;
+  }
+
+  .secao {
+    padding: 3rem 0;
+  }
+
+  .secaoTitulo {
+    font-size: 1.7rem;
+  }
+
+  .logo {
+    font-size: 1.3rem;
+  }
+
+  .card {
+    padding: 1.3rem;
+  }
+
+  .cardNome {
+    font-size: 1.25rem;
+  }
+
+  .btn {
+    padding: 0.75rem 1.2rem;
+    font-size: 0.82rem;
+  }
+
   .tabela th,
   .tabela td {
     padding: 0.65rem 0.8rem;
     font-size: 0.82rem;
+  }
+
+  .footerInner {
+    flex-direction: column;
+    gap: 1.2rem;
   }
 }
