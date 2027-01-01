@@ -3,7 +3,6 @@ import Footer from "@/components/Footer";
 import { getUnidades } from "@/lib/api";
 
 export const metadata = { title: "Horários" };
-export const dynamic = "force-dynamic";
 
 export default async function HorariosPage() {
   const unidades = await getUnidades();

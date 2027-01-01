@@ -5,7 +5,6 @@ import UnidadeCard from "@/components/UnidadeCard";
 import { getUnidades } from "@/lib/api";
 import Link from "next/link";
 
-export const dynamic = "force-dynamic";
 
 export default async function Home() {
   const unidades = await getUnidades();

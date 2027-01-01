@@ -3,7 +3,6 @@ import Footer from "@/components/Footer";
 import { getUnidades } from "@/lib/api";
 
 export const metadata = { title: "Planos" };
-export const dynamic = "force-dynamic";
 
 export default async function PlanosPage() {
   const unidades = await getUnidades();

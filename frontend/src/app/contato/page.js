@@ -3,7 +3,6 @@ import Footer from "@/components/Footer";
 import { getUnidades } from "@/lib/api";
 
 export const metadata = { title: "Contato" };
-export const dynamic = "force-dynamic";
 
 export default async function ContatoPage() {
   const unidades = await getUnidades();

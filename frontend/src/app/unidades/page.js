@@ -4,7 +4,6 @@ import UnidadeCard from "@/components/UnidadeCard";
 import { getUnidades } from "@/lib/api";
 
 export const metadata = { title: "Unidades" };
-export const dynamic = "force-dynamic";
 
 export default async function UnidadesPage() {
   const unidades = await getUnidades();
