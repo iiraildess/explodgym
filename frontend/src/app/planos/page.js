@@ -37,6 +37,13 @@ export default async function PlanosPage() {
                 </div>
               ))}
             </div>
+            <p
+              className="secaoSub"
+              style={{ marginTop: "2rem", marginBottom: 0 }}
+            >
+              Consulte os demais planos no nosso whatsapp ou indo até uma das
+              academias.
+            </p>
           </div>
         </section>
       </main>

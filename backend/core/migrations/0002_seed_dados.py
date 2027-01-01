@@ -43,8 +43,8 @@ def seed(apps, schema_editor):
             unidade=unidade,
             nome="Mensalidade",
             defaults={
-                "descricao": "Acesso livre à musculação em todos os horários de funcionamento da unidade.",
-                "preco": "Consulte",
+                "descricao": "Acesso livre à musculação em todos os horários de funcionamento da unidade. Taxa de matrícula cobrada à parte.",
+                "preco": "A partir de R$ 137/mês",
                 "destaque": False,
             },
         )
@@ -53,17 +53,8 @@ def seed(apps, schema_editor):
             nome="Diária / Avulsa",
             defaults={
                 "descricao": "Treino avulso para quem quer conhecer a academia antes de assinar.",
-                "preco": "Consulte",
+                "preco": "R$ 27",
                 "destaque": False,
-            },
-        )
-        Plano.objects.get_or_create(
-            unidade=unidade,
-            nome="Plano Estudante",
-            defaults={
-                "descricao": "Condições especiais para estudantes. Apresente documento na unidade.",
-                "preco": "Consulte",
-                "destaque": True,
             },
         )
 

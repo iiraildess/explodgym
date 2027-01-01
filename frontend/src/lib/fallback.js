@@ -25,9 +25,8 @@ export const UNIDADES_FALLBACK = [
       { dia: "dom", label: "Domingo", abertura: "09:00 - 12:00", fechamento: "-" },
     ],
     planos: [
-      { nome: "Mensalidade", descricao: "Acesso livre à musculação em todos os horários de funcionamento da unidade.", preco: "Consulte", destaque: false },
-      { nome: "Diária / Avulsa", descricao: "Treino avulso para quem quer conhecer a academia antes de assinar.", preco: "Consulte", destaque: false },
-      { nome: "Plano Estudante", descricao: "Condições especiais para estudantes. Apresente documento na unidade.", preco: "Consulte", destaque: true },
+      { nome: "Mensalidade", descricao: "Acesso livre à musculação em todos os horários de funcionamento da unidade. Taxa de matrícula cobrada à parte.", preco: "A partir de R$ 137/mês", destaque: false },
+      { nome: "Diária / Avulsa", descricao: "Treino avulso para quem quer conhecer a academia antes de assinar.", preco: "R$ 27", destaque: false },
     ],
   },
   {
@@ -55,9 +54,8 @@ export const UNIDADES_FALLBACK = [
       { dia: "dom", label: "Domingo", abertura: "09:00 - 12:00", fechamento: "-" },
     ],
     planos: [
-      { nome: "Mensalidade", descricao: "Acesso livre à musculação em todos os horários de funcionamento da unidade.", preco: "Consulte", destaque: false },
-      { nome: "Diária / Avulsa", descricao: "Treino avulso para quem quer conhecer a academia antes de assinar.", preco: "Consulte", destaque: false },
-      { nome: "Plano Estudante", descricao: "Condições especiais para estudantes. Apresente documento na unidade.", preco: "Consulte", destaque: true },
+      { nome: "Mensalidade", descricao: "Acesso livre à musculação em todos os horários de funcionamento da unidade. Taxa de matrícula cobrada à parte.", preco: "A partir de R$ 137/mês", destaque: false },
+      { nome: "Diária / Avulsa", descricao: "Treino avulso para quem quer conhecer a academia antes de assinar.", preco: "R$ 27", destaque: false },
     ],
   },
 ];
